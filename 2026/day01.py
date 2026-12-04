@@ -1,3 +1,8 @@
+# Advent of Code 2026 - Day 1
+# 
+# https://adventofcode.com/2026/day/1
+ 
+
 def part1(data):
     """Solve part 1 of the puzzle"""
     # Implementation here
