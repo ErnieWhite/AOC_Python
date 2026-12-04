@@ -16,7 +16,10 @@ def part1(data):
 def part2(data):
     """Solve part 2 of the puzzle"""
     # Implementation here
-    pass
+    bottom_3 = [x[0] for x in sorted(Counter(data).most_common(), key=lambda x: x[1])[:3]]
+    return math.prod(bottom_3)
+
+
 
 if __name__ == "__main__":
     # Read input data
