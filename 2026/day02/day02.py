@@ -10,7 +10,7 @@ def part2(data):
 
 if __name__ == "__main__":
     # Read input data
-    with open("input.txt", "r") as f:
+    with open("./2026/day02/input.txt", "r") as f:
         data = f.read().strip()
     
     # Solve and print results
