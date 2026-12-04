@@ -4,14 +4,14 @@
 
 
 from collections import Counter
+import math
  
 
 def part1(data):
     """Solve part 1 of the puzzle"""
     # Implementation here
-    counts = Counter(data)
-    print(counts.most_common(3))
-    pass
+    top_3 = [x[0] for x in Counter(data).most_common(3)]
+    return math.prod(top_3)
 
 def part2(data):
     """Solve part 2 of the puzzle"""
@@ -20,8 +20,8 @@ def part2(data):
 
 if __name__ == "__main__":
     # Read input data
-    with open("input.txt", "r") as f:
-        data = f.read().strip()
+    with open("./2026/input.txt", "r") as f:
+        data = [int(line.strip()) for line in f.readlines()]
     
     # Solve and print results
     print(f"Part 1: {part1(data)}")
